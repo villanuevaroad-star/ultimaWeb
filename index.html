@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diana</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#ffeef5;
+      color:#333;
+    }
+
+    header{
+      background:#ff66a3;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:50px;
+    }
+
+    nav{
+      margin-top:10px;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    .inicio{
+      height:80vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .contenido{
+      background:white;
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.1);
+      max-width:600px;
+    }
+
+    .contenido h2{
+      font-size:40px;
+      color:#ff66a3;
+      margin-bottom:15px;
+    }
+
+    .contenido p{
+      font-size:18px;
+      margin-bottom:25px;
+      line-height:1.6;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 30px;
+      background:#ff66a3;
+      color:white;
+      text-decoration:none;
+      border-radius:30px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ff3385;
+    }
+
+    .tarjetas{
+      padding:50px 10%;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      text-align:center;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .card h3{
+      color:#ff66a3;
+      margin-bottom:10px;
+    }
+
+    footer{
+      text-align:center;
+      background:#ff66a3;
+      color:white;
+      padding:15px;
+      margin-top:30px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Diana</h1>
+
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Sobre mí</a>
+      <a href="#">Contacto</a>
+    </nav>
+
+  </header>
+
+  <section class="inicio">
+
+    <div class="contenido">
+
+      <h2>Bienvenidos</h2>
+
+      <p>
+        Hola, soy Diana. Esta es mi página web sencilla, bonita y moderna
+        creada en Visual Studio Code.
+      </p>
+
+      <a href="#" class="btn">Ver Más</
+    </div>
+
+  </section>
+
+  <section class="tarjetas">
+
+    <div class="card">
+      <h3>Creativa</h3>
+      <p>Me gusta crear diseños bonitos y diferentes.</p>
+    </div>
+
+    <div class="card">
+      <h3>Responsable</h3>
+      <p>Siempre doy lo mejor en mis proyectos.</p>
+    </div>
+
+    <div class="card">
+      <h3>Moderna</h3>
+      <p>Con estilos simples pero elegantes.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Diana</p>
+  </footer>
+
+</body>
+</html>
